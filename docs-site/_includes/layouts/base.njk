@@ -26,7 +26,8 @@
 {% endblock %}
 
 {% block govukHeader %}
-  {{ govukGenericHeader({ logoText: site.organisation, url: "/" }) }}
+  {% set organisationLogo %}<img class="app-header__logo" src="/media/ofdia-lesser-arms-landscape.svg" alt="{{ site.organisation }}" width="1240" height="96">{% endset %}
+  {{ govukGenericHeader({ logoHtml: organisationLogo, url: "/", classes: "app-header" }) }}
 {% endblock %}
 
 {% block govukServiceNavigation %}
