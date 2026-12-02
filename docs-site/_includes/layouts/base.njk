@@ -16,8 +16,8 @@
 {% block pageTitle %}{% if title and title != site.title %}{{ title }} – {% endif %}{{ site.title }}{% endblock %}
 
 {% block headIcons %}
-  {# DCMS magenta (#ED1588), sampled from the OfDIA logo. Inline to avoid a site base-path dependency. #}
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Ccircle%20cx='16'%20cy='16'%20r='14'%20fill='%23ED1588'/%3E%3C/svg%3E">
+  {# DCMS magenta (#ED1588), sampled from the OfDIA logo. #}
+  <link rel="icon" type="image/svg+xml" href="/media/favicon.svg">
 {% endblock %}
 
 {% block head %}
