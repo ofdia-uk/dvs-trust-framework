@@ -15,7 +15,10 @@
 
 {% block pageTitle %}{% if title and title != site.title %}{{ title }} – {% endif %}{{ site.title }}{% endblock %}
 
-{% block headIcons %}{% endblock %}
+{% block headIcons %}
+  {# DCMS magenta (#ED1588), sampled from the OfDIA logo. #}
+  <link rel="icon" type="image/svg+xml" href="/media/favicon.svg">
+{% endblock %}
 
 {% block head %}
   <link rel="stylesheet" href="/assets/site.css">
