@@ -11,6 +11,31 @@
   ),
 );
 
+// OfDIA identity in the shared header. The approved landscape artwork replaces
+// the text-only organisation name and sits on white at a readable size.
+.app-header {
+  --govuk-text-colour: #{govuk-colour("black")};
+  background: govuk-colour("white");
+}
+
+.app-header .govuk-generic-header__logo {
+  padding-top: govuk-spacing(4);
+  padding-bottom: govuk-spacing(4);
+}
+
+.app-header .govuk-generic-header__homepage-link {
+  display: inline-block;
+  margin-right: 0;
+  line-height: 0;
+}
+
+.app-header__logo {
+  display: block;
+  width: 620px;
+  max-width: 100%;
+  height: auto;
+}
+
 // The shared header. The service name is too long to share a row with the
 // navigation, so from tablet width up the service name has its own row and
 // the navigation sits in a row below it, aligned with it, rather than
