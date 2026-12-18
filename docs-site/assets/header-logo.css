@@ -1,9 +1,0 @@
-/* The approved OfDIA artwork is a 1240x96 raster embedded in an SVG.
-   Its bottom 28px contains corrupted pixels (black blocks and stray lines).
-   Keep the intact 1240x68 portion at every viewport width without stretching
-   the crest or wordmark. The image remains the accessible header-home link. */
-.app-header__logo {
-  aspect-ratio: 1240 / 68;
-  object-fit: cover;
-  object-position: top;
-}
