@@ -26,7 +26,9 @@
 {% endblock %}
 
 {% block govukHeader %}
-  {% set organisationLogo %}<img class="app-header__logo" src="/media/ofdia-lesser-arms-landscape.svg" alt="{{ site.organisation }}" width="1240" height="96">{% endset %}
+  {# The SVG wraps a 1240x96 raster whose lower 28px contain black artefacts.
+     Display only the intact 1240x68 area, keeping the logo responsive. #}
+  {% set organisationLogo %}<img class="app-header__logo" src="/media/ofdia-lesser-arms-landscape.svg" alt="{{ site.organisation }}" width="1240" height="96" style="aspect-ratio:1240/68;object-fit:cover;object-position:top">{% endset %}
   {{ govukGenericHeader({ logoHtml: organisationLogo, url: "/", classes: "app-header" }) }}
 {% endblock %}
 
